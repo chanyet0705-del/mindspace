@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-🔗 [https://chanyet0705-del.github.io/mindspace/](https://chanyet0705-del.github.io/mindspace/index.html)
+🔗 [https://chanyet0705-del.github.io/mindspace/index.html](https://chanyet0705-del.github.io/mindspace/index.html)
 
 ## 功能特性
 
